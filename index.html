@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MONO Coffee — specialty coffee and freshly baked treats in Phnom Penh.">
+  <title>MONO Coffee — Find Your Slow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav wrap">
+      <a class="brand" href="#home"><span class="brand-icon">M.</span> MONO COFFEE</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <div class="nav-menu">
+        <a href="#home">Home</a><a href="#story">Our story</a><a href="#drinks">The menu</a><a href="#visit">Find us</a>
+      </div>
+      <a class="nav-cta" href="#drinks">ORDER A CUP <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="kicker">SPECIALTY COFFEE · PHNOM PENH</p>
+          <h1>Find your<br><i>slow.</i></h1>
+          <p class="hero-description">A thoughtful cup, a quiet corner, and a little time for yourself. Welcome to your new favorite coffee spot.</p>
+          <a class="round-link" href="#drinks">EXPLORE THE MENU <span>↘</span></a>
+        </div>
+        <div class="hero-side-note">GOOD COFFEE<br>GOOD COMPANY<br>GOOD DAYS.</div>
+      </div>
+      <div class="hero-bottom wrap"><span>EST. 2024</span><span>BREWED WITH INTENTION</span><span>01 — 04</span></div>
+    </section>
+
+    <section class="story wrap section" id="story">
+      <div class="story-heading"><p class="kicker">A PLACE TO PAUSE</p><h2>Simple things.<br><i>Made special.</i></h2></div>
+      <div class="story-body">
+        <p>We started MONO with one simple idea: coffee should make your day feel a little better. We care about the beans, the craft, and the small details that turn an everyday coffee into a moment worth keeping.</p>
+        <a class="line-link" href="#visit">A little more about us <span>↗</span></a>
+      </div>
+      <div class="story-photo"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=90" alt="Coffee and pastries on a cafe table"><span>YOUR EVERYDAY RITUAL.</span></div>
+    </section>
+
+    <section class="drinks section" id="drinks">
+      <div class="wrap">
+        <div class="menu-top"><div><p class="kicker">THE GOOD STUFF</p><h2>Made to be<br><i>sipped slowly.</i></h2></div><p>Thoughtfully prepared drinks<br>for wherever the day takes you.</p></div>
+        <div class="drink-list">
+          <article class="drink"><span class="drink-number">01</span><div><h3>Brown Sugar Latte</h3><p>Espresso · milk · house brown sugar</p></div><strong>$3.50</strong></article>
+          <article class="drink"><span class="drink-number">02</span><div><h3>Dirty Matcha</h3><p>Japanese matcha · fresh milk · espresso</p></div><strong>$4.00</strong></article>
+          <article class="drink"><span class="drink-number">03</span><div><h3>Classic Americano</h3><p>Double espresso · hot water</p></div><strong>$2.50</strong></article>
+          <article class="drink"><span class="drink-number">04</span><div><h3>Vanilla Cold Brew</h3><p>Slow-steeped coffee · vanilla · ice</p></div><strong>$3.75</strong></article>
+        </div>
+        <p class="menu-disclaimer">Sample menu and prices — customize them for your coffee shop.</p>
+      </div>
+    </section>
+
+    <section class="feature">
+      <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1800&q=90" alt="Warm and inviting coffee shop interior">
+      <div class="feature-overlay"></div>
+      <div class="feature-text"><p class="kicker">TAKE YOUR TIME</p><h2>Your seat<br>is <i>waiting.</i></h2><a class="round-link light-link" href="#visit">COME ON IN <span>↗</span></a></div>
+    </section>
+
+    <section class="visit wrap section" id="visit">
+      <div><p class="kicker">COME FIND US</p><h2>See you<br><i>over coffee.</i></h2></div>
+      <div class="visit-info">
+        <div><span>ADDRESS</span><p>123 Street 240, Phnom Penh, Cambodia</p></div>
+        <div><span>OPENING HOURS</span><p>Every day · 7:00 AM – 8:00 PM</p></div>
+        <div><span>GET IN TOUCH</span><p>hello@monocoffee.example<br>+855 12 345 678</p></div>
+        <a class="round-link dark-link" href="mailto:hello@monocoffee.example">SAY HELLO <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-icon">M.</span> MONO COFFEE</a><span>FIND YOUR SLOW.</span><span>© 2026 MONO COFFEE</span></div></footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.querySelector('.nav-menu');
+    toggle.addEventListener('click', () => {
+      const isOpen = menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(isOpen));
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
+</body>
+</html>
